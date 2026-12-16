@@ -1,0 +1,34 @@
+# Display style (used when main selects StyledRenderer<FileStyle>).
+# Each line: view_mode entity symbol red green blue
+#   view mode: standard, enemies, impassable, status_cells, all (every mode)
+#   entity:    player, ally, enemy, factory, wall, slow_terrain,
+#              plain_terrain, status_cell, hidden
+#   symbol:    1-3 characters, "none" = no symbol; '%' = cell traversal difficulty
+#   color:     symbol color, each component 0-255
+# Entities missing from this file keep the standard style.
+# If the file is invalid (bad line, unknown name, color outside 0-255, an entity
+# set twice for the same view mode), the standard style is used and a warning
+# is shown in the menu.
+
+all player @ 0 0 0
+all ally A 0 0 0
+all factory F 230 230 230
+all slow_terrain % 230 230 230
+all plain_terrain none 230 230 230
+all hidden ? 90 90 100
+
+standard wall # 230 230 230
+enemies wall # 230 230 230
+impassable wall X 255 210 0
+status_cells wall # 230 230 230
+
+standard status_cell none 0 0 0
+enemies status_cell none 0 0 0
+impassable status_cell none 0 0 0
+status_cells status_cell * 255 80 255
+
+# In the enemies view, enemy symbols are white so they stand out.
+standard enemy E 0 0 0
+enemies enemy E 255 255 255
+impassable enemy E 0 0 0
+status_cells enemy E 0 0 0
