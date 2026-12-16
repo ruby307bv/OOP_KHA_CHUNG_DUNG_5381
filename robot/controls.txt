@@ -1,0 +1,23 @@
+# Controls: action = key
+# Every action needs exactly one key, and a key can be used for one action only.
+# If this file is invalid, the default controls are used and a warning is shown.
+# Key names: A-Z, 0-9, Numpad0-Numpad9, F1-F12, Escape, Space, Enter, Tab,
+#            Backspace, Up, Down, Left, Right
+move_up = W
+move_down = S
+move_left = A
+move_right = D
+slot_1 = 1
+slot_2 = 2
+slot_3 = 3
+slot_4 = 4
+item_1 = F1
+item_2 = F2
+item_3 = F3
+item_4 = F4
+end_turn = X
+switch_view = V
+cancel = Escape
+save = F5
+load = F9
+menu = Q
